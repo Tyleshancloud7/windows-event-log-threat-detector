@@ -1,0 +1,44 @@
+[
+  {
+    "event_id": 4625,
+    "timestamp": "2026-03-11T08:00:01",
+    "user": "administrator",
+    "ip": "192.168.1.50",
+    "message": "An account failed to log on"
+  },
+  {
+    "event_id": 4625,
+    "timestamp": "2026-03-11T08:00:05",
+    "user": "administrator",
+    "ip": "192.168.1.50",
+    "message": "An account failed to log on"
+  },
+  {
+    "event_id": 4625,
+    "timestamp": "2026-03-11T08:00:10",
+    "user": "administrator",
+    "ip": "192.168.1.50",
+    "message": "An account failed to log on"
+  },
+  {
+    "event_id": 4624,
+    "timestamp": "2026-03-11T08:00:15",
+    "user": "administrator",
+    "ip": "192.168.1.50",
+    "message": "An account was successfully logged on"
+  },
+  {
+    "event_id": 4672,
+    "timestamp": "2026-03-11T08:00:30",
+    "user": "administrator",
+    "ip": "192.168.1.50",
+    "message": "Special privileges assigned to new logon"
+  },
+  {
+    "event_id": 4625,
+    "timestamp": "2026-03-11T08:02:01",
+    "user": "guest",
+    "ip": "10.0.0.8",
+    "message": "An account failed to log on"
+  }
+]
